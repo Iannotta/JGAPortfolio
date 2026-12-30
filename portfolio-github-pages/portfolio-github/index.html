@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home — Gabriele Iannotta</title>
+  <meta name="description" content="Portfolio di Gabriele Iannotta, sceneggiatore, regista e attore.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/stile.css">
+  <script defer src="dati/profilo.js"></script>
+  <script defer src="dati/lavori.js"></script>
+  <script defer src="dati/novita.js"></script>
+  <script defer src="js/sito.js"></script>
+</head>
+<body data-page="index">
+  <!-- Menu comune a tutte le pagine -->
+  <header>
+    <a class="logo" href="index.html">GABRIELE <b>IANNOTTA</b></a>
+    <button class="burger" id="bg" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+  <nav id="menu" aria-label="Menu principale" inert>
+    <a href="index.html" class="on" aria-current="page">Home</a>
+    <a href="biografia.html">Biografia</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="lavori.html">Lavori</a>
+    <a href="regia.html">Regia</a>
+    <a href="curriculum.html">Curriculum</a>
+    <a href="nuovi-progetti.html">Nuovi progetti</a>
+    <small data-profilo="sottotitolo">SCENEGGIATORE / REGISTA / ATTORE</small>
+  </nav>
+
+  <!-- CONTENUTO DELLA PAGINA: puoi modificare i testi qui sotto. -->
+  <main>
+    <section style="padding: 0; position: relative">
+      <div class="ph hero" data-foto="hero">Foto di copertina</div>
+      <div class="hero-t">
+        <h1 class="big" data-profilo="nome">GABRIELE IANNOTTA</h1>
+        <p data-profilo="sottotitolo">SCENEGGIATORE / REGISTA / ATTORE</p>
+      </div>
+      <div class="scroll"></div>
+    </section>
+    <div class="marquee" aria-hidden="true"><div>RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ RADIO ✦ CINEMA ✦ PALCOSCENICO ✦ REGIA ✦ </div></div>
+
+    <section>
+      <div class="split">
+        <div>
+          <div class="eyebrow">Presentazione</div>
+          <h2 class="h2">Un artista tra molti linguaggi.</h2>
+          <p>[Breve introduzione dell’artista: chi è, cosa fa, cosa lo muove.]</p>
+          <a class="btn" href="biografia.html">Biografia</a>
+        </div>
+        <div class="ph media-slot" data-foto="ritrattoHome">Ritratto di forte impatto</div>
+      </div>
+    </section>
+
+    <section class="soft">
+      <div class="eyebrow">In evidenza</div>
+      <h2 class="h2 section-title">Selezione</h2>
+      <div class="grid" id="in-evidenza"></div>
+    </section>
+
+    <div class="three">
+      <a class="area" data-n="01" href="lavori.html?cat=radio"><h3>Radio</h3><span>Vai all’archivio →</span></a>
+      <a class="area" data-n="02" href="lavori.html?cat=cinema"><h3>Cinema</h3><span>Vai all’archivio →</span></a>
+      <a class="area" data-n="03" href="lavori.html?cat=palco"><h3>Palcoscenico</h3><span>Vai all’archivio →</span></a>
+    </div>
+
+    <section>
+      <div class="split rev">
+        <div class="ph media-slot" data-foto="setHome">Foto dal set</div>
+        <div>
+          <div class="eyebrow">Regia</div>
+          <h2 class="h2">Dietro la macchina da presa.</h2>
+          <p>[Breve dichiarazione sul linguaggio registico.]</p>
+          <a class="btn" href="regia.html">Scopri la regia</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="green">
+      <div class="eyebrow">Ultimi progetti</div>
+      <h2 class="h2 section-title">Novità</h2>
+      <div id="ultime-novita"></div>
+      <p><a class="btn" href="nuovi-progetti.html">Tutti i nuovi progetti</a></p>
+    </section>
+
+    <section>
+      <div class="eyebrow">Video</div>
+      <h2 class="h2 section-title">Showreel &amp; backstage</h2>
+      <div class="grid">
+        <div><div class="ph media-slot vid" data-video="showreel">Video showreel</div><h3>Showreel</h3></div>
+        <div><div class="ph media-slot vid" data-video="backstage">Video backstage</div><h3>Backstage</h3></div>
+        <div><div class="ph media-slot vid" data-video="trailer">Video trailer</div><h3>Trailer</h3></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scheda di un lavoro (riempita automaticamente) -->
+  <div id="modal" role="dialog" aria-modal="true" aria-label="Scheda del lavoro">
+    <div class="mbox" id="mb"></div>
+  </div>
+
+  <footer>
+    <h2 class="h2">Parliamone.</h2>
+    <p id="contatti">[Inserisci i contatti in dati/profilo.js]</p>
+    <p id="social"></p>
+    <p class="meta">© <span id="anno">2026</span> <span data-profilo="nome">GABRIELE IANNOTTA</span></p>
+  </footer>
+  <noscript>Attiva JavaScript per utilizzare i filtri, le schede e il menu del portfolio.</noscript>
+</body>
+</html>
